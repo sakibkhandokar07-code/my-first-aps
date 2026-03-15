@@ -1,0 +1,5 @@
+{
+  "name": "Smart WiFi Service Manager",
+  "description": "A modern, professional app for managing WiFi ISP clients with admin and client roles, billing, live speed monitoring, and notifications.",
+  "requestFramePermissions": []
+}
